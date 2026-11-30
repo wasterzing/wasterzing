@@ -50,15 +50,6 @@ analysis of pupillometry data. Investigates relationships
 between preparatory pupil dynamics, spatial attentional 
 allocation, and visual search performance.
 
-### Model-Free and Model-Based Reinforcement Learning
-**Python | Reinforcement Learning | Computational Modeling**
-
-A computational exploration of model-free and model-based 
-reinforcement learning in a simulated grid-world environment. 
-Examines the trade-offs between experience-based value learning 
-and prospective planning, motivated by theories of adaptive 
-decision-making and strategy arbitration.
-
 ## Contact
 
 - Email: wasterzing@ucdavis.edu

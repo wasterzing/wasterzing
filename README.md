@@ -25,8 +25,9 @@ technologies that support and augment human cognition.
 ## Research Interests
 
 - Attention and working memory
+- Neural mechanisms and dynamics of attention and perception
 - Computational cognitive neuroscience
-- Adaptive cognitive control
+- Adaptive cognitive control involved in task representations and statistical learning
 - Cognitive modeling
 - Human cognitive augmentation
 
@@ -34,7 +35,7 @@ technologies that support and augment human cognition.
 
 - **Programming:** Python, R, MATLAB
 - **Computational Methods:** Neural networks, reinforcement 
-  learning
+  learning, Bayesian models
 - **Research Methods:** EEG, eye-tracking, pupillometry
 - **Data Analysis:** Statistical modeling, preprocessing, 
   visualization
